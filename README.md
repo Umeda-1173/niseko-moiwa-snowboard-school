@@ -4,7 +4,7 @@
 
 ニセコモイワスキーリゾートで営業する、JSBA公認スノーボードスクールのウェブサイトと予約システムです。
 
-**デモ:** https://USERNAME.github.io/REPOSITORY/
+**デモ:** https://USERNAME.github.io/REPOSITORY/](https://umeda-1173.github.io/niseko-moiwa-snowboard-school/
 （予約ページは予約システムにつないでいないデモ表示です。送信しても予約にはなりません）
 
 | PC | スマホ | 予約ページ |
